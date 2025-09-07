@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>פסיפסים – תלמיד</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>שלום תלמיד 👋</h1>
+      <div class="grid-3">
+        <div class="stat">
+          <div>
+            <div class="badge">כמה פסיפסים יש לי</div>
+            <div class="num" id="mosaics">0</div>
+          </div>
+        </div>
+        <div class="stat">
+          <div>
+            <div class="badge">הזדהות</div>
+            <div id="whoami">—</div>
+          </div>
+        </div>
+        <div class="stat">
+          <div class="toolbar">
+            <a href="password.html"><button>שינוי סיסמה</button></a>
+            <button class="secondary" onclick="logout()">התנתק</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="scripts/student.js"></script>
+  <script src="scripts/auth.js"></script>
+</body>
+</html>

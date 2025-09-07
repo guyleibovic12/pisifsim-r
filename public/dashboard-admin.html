@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>פסיפסים – אדמין</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>👨‍💼 לוח אדמין – פסיפסים</h1>
+      <div class="toolbar">
+        <a href="password.html"><button>שינוי סיסמה</button></a>
+        <button class="secondary" onclick="logout()">התנתק</button>
+      </div>
+
+      <h2>משתמשים</h2>
+      <div class="row">
+        <div class="card">
+          <h3>הוספת משתמש</h3>
+          <label>שם משתמש</label><input id="uUser">
+          <label>תפקיד</label>
+          <select id="uRole">
+            <option value="teacher">מורה</option>
+            <option value="student">תלמיד</option>
+            <option value="admin">אדמין</option>
+          </select>
+          <label>סיסמה</label><input id="uPass" type="password">
+          <label>מס' פסיפסים (לתלמיד)</label><input id="uMos" type="number" value="0">
+          <div class="toolbar"><button id="uAdd">הוסף</button></div>
+          <div id="uMsg" class="err"></div>
+        </div>
+        <div class="card">
+          <h3>רשימת משתמשים</h3>
+          <table>
+            <thead><tr><th>ID</th><th>שם</th><th>תפקיד</th><th>פסיפסים</th><th>פעולות</th></tr></thead>
+            <tbody id="uTable"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <h2>כיתות</h2>
+      <div class="row">
+        <div class="card">
+          <h3>יצירת כיתה</h3>
+          <label>שם כיתה</label><input id="cName">
+          <label>מזהה מורה</label><input id="cTeacher">
+          <div class="toolbar"><button id="cAdd">צור</button></div>
+          <div id="cMsg" class="err"></div>
+        </div>
+        <div class="card">
+          <h3>רשימת כיתות</h3>
+          <table>
+            <thead><tr><th>ID</th><th>שם כיתה</th><th>מורה</th><th>פעולות</th></tr></thead>
+            <tbody id="cTable"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <h2>שיוך תלמידים לכיתה</h2>
+      <div class="row">
+        <div class="card">
+          <label>ID כיתה</label><input id="eCid">
+          <label>ID תלמיד</label><input id="eSid">
+          <div class="toolbar">
+            <button id="eEnroll">שייך</button>
+            <button class="secondary" id="eRemove">הסר</button>
+          </div>
+          <div id="eMsg" class="err"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <script src="scripts/admin.js"></script>
+  <script src="scripts/auth.js"></script>
+</body>
+</html>

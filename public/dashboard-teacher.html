@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>פסיפסים – מורה</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>שלום מורה 👋</h1>
+      <div class="toolbar">
+        <a href="password.html"><button>שינוי סיסמה</button></a>
+        <button class="secondary" onclick="logout()">התנתק</button>
+      </div>
+      <h2>הכיתות שלי</h2>
+      <div id="classes"></div>
+      <div class="row">
+        <div class="card">
+          <h2>כניסה לכיתה עם סיסמה</h2>
+          <label>מזהה כיתה</label><input id="enterId">
+          <label>סיסמת כיתה</label><input id="enterPwd" type="password">
+          <div class="toolbar"><button id="enterBtn">כניסה</button></div>
+          <div id="enterMsg" class="err"></div>
+        </div>
+        <div class="card">
+          <h2>קביעת/עדכון סיסמת כיתה</h2>
+          <label>מזהה כיתה</label><input id="setId">
+          <label>סיסמת כיתה חדשה</label><input id="setPwd" type="password">
+          <div class="toolbar"><button id="setBtn">עדכן</button></div>
+          <div id="setMsg" class="err"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="scripts/teacher.js"></script>
+  <script src="scripts/auth.js"></script>
+</body>
+</html>

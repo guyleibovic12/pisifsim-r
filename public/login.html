@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>פסיפסים – התחברות</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card login-card">
+      <h1>🔐 פסיפסים – כניסה</h1>
+      <form id="loginForm">
+        <label>שם משתמש</label>
+        <input name="username" required>
+        <label>סיסמה</label>
+        <input type="password" name="password" required>
+        <button type="submit">התחבר</button>
+      </form>
+      <div id="msg" class="err"></div>
+      <small>בריצה ראשונה: סיסמת admin מופיעה בלוגים.</small>
+    </div>
+  </div>
+  <script src="scripts/auth.js"></script>
+</body>
+</html>
